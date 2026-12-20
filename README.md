@@ -6,3 +6,4 @@ The purpose is to facilitate reset (reinstall) the operating system for oneself.
 - [npm](npm-install-guide.md)
 - [python](python-install-guide.md)
 - [uv](uv-install-guide.md)
+- [xiaohe-shuangpin](win11-xiaohe-shuangpin-install-guide.md)
