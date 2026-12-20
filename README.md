@@ -2,6 +2,7 @@
 The purpose is to facilitate reset (reinstall) the operating system for oneself.
 
 - [software-list](software-list-windows.md)
+- [docker](docker-install-guide.md)
 - [mysql](docker-mysql-8.4-install-guide.md)
 - [npm](npm-install-guide.md)
 - [python](python-install-guide.md)
