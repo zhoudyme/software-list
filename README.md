@@ -1,4 +1,8 @@
 # software-list
 The purpose is to facilitate reset (reinstall) the operating system for oneself.
 
-- [Windows](SoftwareList-Windows.md)
+- [software-list](software-list-windows.md)
+- [mysql](docker-mysql-8.4-install-guide.md)
+- [npm](npm-install-guide.md)
+- [python](python-install-guide.md)
+- [uv](uv-install-guide.md)
