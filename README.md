@@ -3,6 +3,7 @@ The purpose is to facilitate reset (reinstall) the operating system for oneself.
 
 - [software-list](software-list-windows.md)
 - [agy](agy-install-guide.md)
+- [claude-code](claude-code-install-guide.md)
 - [docker](docker-install-guide.md)
 - [mysql](docker-mysql-8.4-install-guide.md)
 - [npm](npm-install-guide.md)
